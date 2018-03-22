@@ -7,7 +7,7 @@ Cada usuario, tanto conductor como pasajero, tendrán una puntuación después d
 
 ***
 
-## Integrantes del grupo arNTC:
+## Integrantes del grupo NTC:
 
 * **Nombre:** Muiña, Sebastián Gabriel **Correo:** sebastiangabrielm@gmail.com **Rol:** Scrum Master.
 * **Nombre:** Steib, Cristian **Correo:** cristiansteib@gmail.com **Rol:** Development.
