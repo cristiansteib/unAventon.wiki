@@ -7,3 +7,8 @@ Se detallo el sistema de cobro entre los pasajeros y la forma de monetizar de la
 Se descartaron variantes del sistema, como determinados tipos de vehiculos, formas de cobro no digitales, limitaciones al momento de registrar un vehiculo.
 
 
+Resumen de la segunda entrevista
+
+Se definieron las edades de los usuarios. Y detalles de la aplicacion como ser el uso de la misma para otras cuestiones no permitidas (envio de encomiendas, cargos extra por equipaje, mascotas).
+Falta definir caracteristicas del hardware necesarios en funcion del tiempo de respuesta deseado por el cliente.
+
