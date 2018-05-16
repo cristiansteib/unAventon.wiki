@@ -9,5 +9,12 @@ Enlace al repositorio de la documentacion: [Respositorio Documentacion](https://
   * UML base de datos
 
 * Tercer entrega
- * PGP (Plan de Gestión de Proyecto) [Link](https://docs.google.com/document/d/1WDjPyl74WfHBgRjUR0IQpSAslQISPT-rhGCfzHxo9bM/edit?usp=sharing)
- * Anexo de tratamiento de riesgos [Link](https://docs.google.com/document/d/1HAHvoikIii043b20XJ3LXwD9x1ta8SB4iW9GxGkZbxQ/edit?usp=sharing)
+  * PGP (Plan de Gestión de Proyecto) [Link](https://docs.google.com/document/d/1WDjPyl74WfHBgRjUR0IQpSAslQISPT-rhGCfzHxo9bM/edit?usp=sharing)
+  * Anexo de tratamiento de riesgos [Link](https://docs.google.com/document/d/1HAHvoikIii043b20XJ3LXwD9x1ta8SB4iW9GxGkZbxQ/edit?usp=sharing)
+
+***
+
+
+
+
+***
