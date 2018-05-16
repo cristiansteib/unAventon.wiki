@@ -11,7 +11,7 @@ Cada usuario, tanto conductor como pasajero, tendrán una puntuación después d
 
 * **Nombre:** Muiña, Sebastián Gabriel **Correo:** sebastiangabrielm@gmail.com **Rol:** Scrum Master.
 * **Nombre:** Steib, Cristian **Correo:** cristiansteib@gmail.com **Rol:** Development.
-* **Nombre:** Morales, César Luis **Correo:** csrmorales19@gmail.com **Rol:** Product Owner.
+* **Nombre:** Morales, César Luis **Correo:** csrmorales19@gmail.com **Rol:** Development.
 
  
 
