@@ -1,3 +1,18 @@
+18-05-18
+
+**Participantes de la reunion**
+
+- Cesar Morales
+- Muiña Sebastián 
+- Steib Cristian
+
+ **Motivo**
+Se converso grupalmente sobre el uso de las tecnologias jQuery, (como se usa, para que sirve, y que alcance tiene en el proyecto). 
+Determinamos en que etapa del desarrollo se encuentra cada integrante del equipo, para mejorar las prioridades y optimizar los tiempos para la primer demo.
+Refinamos detalles de la implementación del sistema.
+
+***
+
 13-05-18
 
 **Participantes de la reunion**
