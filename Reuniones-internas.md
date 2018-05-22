@@ -1,4 +1,17 @@
 ### Reuniones por medio de HangOuts  
+21-05-18
+
+**Participantes de la reunion**
+
+- Cesar Morales
+- Muiña Sebastián 
+- Steib Cristian
+
+ **Motivo**
+Se converso grupalmente sobre el estado de las historias de usuario y los refinamientos que hay que deberíamos hacerles.
+
+
+***
 
 18-05-18
 
