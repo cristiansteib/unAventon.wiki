@@ -9,7 +9,7 @@
 
  **Motivo**
 Se converso grupalmente sobre el estado de las historias de usuario y los refinamientos que hay que deberíamos hacerles.
-
+COmo filtrar el tema de la muestra de los viajes diarios. semanales y demas
 
 ***
 
