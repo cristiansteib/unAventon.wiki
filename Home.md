@@ -9,9 +9,7 @@ Cada usuario, tanto conductor como pasajero, tendrán una puntuación después d
 
 ## Integrantes del grupo NTC:
 
-* **Nombre:** Muiña, Sebastián Gabriel **Correo:** sebastiangabrielm@gmail.com **Rol:** Scrum Master.
-* **Nombre:** Steib, Cristian **Correo:** cristiansteib@gmail.com **Rol:** Development.
-* **Nombre:** Morales, César Luis **Correo:** csrmorales19@gmail.com **Rol:** Development.
-
+* **Nombre:** Muiña, Sebastián Gabriel **Correo:** sebastiangabrielm@gmail.com **Rol:** Development.
+* **Nombre:** Steib, Cristian **Correo:** cristiansteib@gmail.com **Rol:** Scrum Master .
  
 
